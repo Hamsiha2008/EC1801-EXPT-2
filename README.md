@@ -21,8 +21,6 @@ File name	Purpose
 logic_gates.v	Logic-gate RTL
 logic_gates_tb.v	All input combinations and VCD generation
  # Verilog  Program
-verilog
-// gedit basic_gates.v
 
 module basic_gates (
     input  wire a,
